@@ -1,4 +1,3 @@
-# Documentação Oficial PromoPing
 Este projeto é mantido por Julia Rebouças Leite.
 Para contribuir, visite: ``https://github.com/juliareboucasleite/PromoPing> `` Issues, Pull Requests e Discussões estão abertas para sugestões e melhorias.
 
