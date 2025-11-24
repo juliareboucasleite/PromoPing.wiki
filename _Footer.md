@@ -6,5 +6,4 @@ Apoio ao projeto:
 
 **Patreon** — https://www.patreon.com/Promoping
 
-## Licença:
-Este projeto é distribuído sob a licença definida no repositório.
+**Licença:** Este projeto é distribuído sob a licença definida no repositório.
