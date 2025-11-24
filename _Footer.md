@@ -3,6 +3,7 @@ Para contribuir, visite: ``https://github.com/juliareboucasleite/PromoPing> `` I
 
 Apoio ao projeto:
 **PayPal** — https://www.paypal.com/donate/?hosted_button_id=SCCD4N7Z2GXTW
+
 **Patreon** — https://www.patreon.com/Promoping
 
 ## Licença:
